@@ -1,3 +1,7 @@
+<img width="171" height="53" alt="image" src="https://github.com/user-attachments/assets/f47fcd57-d5f6-4a32-8b56-88e57e17b242" />
+
+
+
 <h1>Hallo! My name is Jome & I'm a very very big Sam Thitivoranan from Disventure Camp fvf lover</h1>
 
    [strwpage](https://samthitivoranan.straw.page)   [guns](https://guns.lol/samthitivoranan)   [yume](https://samthony.straw.page)   [atabook](https://samthitivoranan.atabook.org/)
