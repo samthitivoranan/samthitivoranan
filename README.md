@@ -3,7 +3,8 @@
    [strwpage](https://samthitivoranan.straw.page)   [guns](https://guns.lol/samthitivoranan)   [yume](https://samthony.straw.page)   [atabook](https://samthitivoranan.atabook.org/)
 
 <div></div>
-!(a)[https://64.media.tumblr.com/2c6c8413e39ea4a95c84c64e1214f06d/cdbbf4042fe18cce-d2/s250x400/4ee6c5790419589fe6636ec3432e8b30bbf1facc.gifv]
+<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/adcec5d1-0896-4e31-9299-e6b91be67ff4" />
+
 <!--
 **samthitivoranan/samthitivoranan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
